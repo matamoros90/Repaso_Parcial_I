@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Repaso Primer Parcial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Repaso Primer Parcial</h1>
+
+    <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:15px;">
+      <button onclick="ejGasolina()">1) Gasolina XYZ</button>
+      <button onclick="ejMesAnio()">2) Mes / Año / Días</button>
+      <button onclick="ejVotar()">3) Verificación para Votar</button>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:15px;"> </div>
+    <div>  
+      <h1>Serie II</h1>
+      <button onclick="ejIMC()">4) IMC</button>
+      <button onclick="ejNotas()">5) Notas (15 Veces)</button>
+      <button onclick="ejVectorAutos()">6) Vector Autos (4 vectores)</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
